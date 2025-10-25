@@ -1,0 +1,4 @@
+rootProject.name = 'multiMoudle'
+include 'common'
+include 'rest'
+include 'websocket'
